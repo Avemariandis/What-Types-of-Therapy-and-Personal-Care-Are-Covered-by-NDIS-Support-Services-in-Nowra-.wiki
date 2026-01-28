@@ -37,14 +37,18 @@ NDIS support services in Nowra provide access to a wide range of therapy and per
  Therapy services are covered if they are deemed reasonable and necessary and included in the participant’s NDIS plan.
 
 2. Can I choose my own therapy providers in Nowra?
+
  Yes, participants generally have choice and control to select providers that suit their needs, depending on plan management type.
 
 3. Does NDIS cover personal care every day?
+
  Daily personal care can be funded if the participant requires regular assistance with activities of daily living.
 
 4. Are mental health supports included in NDIS?
+
  NDIS covers disability-related psychological supports but does not replace mainstream mental health services.
 
 5. How do I know which supports my plan covers?
+
  Review your NDIS plan or speak with a support coordinator to understand what services and funding categories apply.
 
